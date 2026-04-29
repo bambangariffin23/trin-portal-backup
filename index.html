@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trin Portal - TRIN POLMAN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        body { 
+            background-color: #f3f7ff; 
+            font-family: 'Inter', sans-serif; 
+        }
+        .card { 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-6 py-12">
+
+    <header class="text-center mb-12">
+        <h1 class="text-6xl md:text-7xl font-extrabold text-blue-600 mb-6 tracking-tight">Trin Portal</h1>
+        <p class="text-gray-500 text-xl text-center max-w-3xl mx-auto leading-relaxed">
+            Dashboard terpadu untuk manajemen layanan dan infrastruktur IT <br class="hidden md:block">
+            <span class="text-blue-400 font-semibold text-lg uppercase tracking-widest">TRIN POLMAN BANDUNG</span>
+        </p>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 w-full max-w-[95rem]">
+
+        <a href="http://172.16.67.47:3001" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-blue-50 rounded-2xl">
+                    <svg class="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h18v12H3zM8 21h8M12 17v4"></path></svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Trin Monitor</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 3001</p>
+        </a>
+
+        <a href="http://172.16.67.47:8082" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-green-50 rounded-2xl">
+                    <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M9 6v12m6-12v12"></path></svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Trin Panel</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 8082</p>
+        </a>
+
+        <a href="http://172.16.67.47:8080" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-purple-50 rounded-2xl">
+                    <svg class="w-8 h-8 text-purple-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM12 4v16M4 12h16"></path></svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Trin Files</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 8080</p>
+        </a>
+
+        <a href="http://172.16.67.47:3000" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-orange-50 rounded-2xl">
+                    <svg class="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 18a3 3 0 100-6 3 3 0 000 6zM18 9a3 3 0 100-6 3 3 0 000 6zM18 21a3 3 0 100-6 3 3 0 000 6zM6 12V6a2 2 0 012-2h7M6 12v3a2 2 0 002 2h7"></path>
+                    </svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Trin Git</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 3000</p>
+        </a>
+
+        <a href="http://172.16.67.47:8081" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-gray-100 rounded-2xl">
+                    <svg class="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.7-3.7a1 1 0 000-1.4l-1.6-1.6a1 1 0 00-1.4 0l-3.7 3.7zM20 11v1a8 8 0 11-16 0v-1M12 12v9m-4-4l4 4 4-4"></path>
+                    </svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Trin Tools</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 8081</p>
+        </a>
+
+        <a href="http://172.16.67.47:8083" target="_blank" class="card bg-white p-6 rounded-3xl shadow-sm text-center">
+            <div class="mb-4 flex justify-center">
+                <div class="p-4 bg-red-50 rounded-2xl">
+                    <svg class="w-8 h-8 text-red-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M16 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+            </div>
+            <h2 class="text-lg font-bold text-gray-800 mb-1">Whoami</h2>
+            <p class="text-gray-400 text-[10px] uppercase tracking-wider font-semibold">Port 8083</p>
+        </a>
+
+    </div>
+
+    <footer class="mt-16 text-gray-400 text-sm font-medium">
+        &copy; 2026 TRIN - Politeknik Manufaktur Bandung
+    </footer>
+
+</body>
+</html>
